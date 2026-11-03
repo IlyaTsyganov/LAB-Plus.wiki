@@ -1,57 +1,51 @@
 # Troubleshooting
 
-Start with the exact LAB Plus version, selected game executable and a full game restart after a native-layer update. Check [Compatibility](Compatibility) before treating Unavailable as a malfunction.
+Check these common issues before changing or reinstalling anything.
 
-## Startup and launch
+## DOOM Eternal won't launch
 
-| Symptom | Check |
-| --- | --- |
-| LABPlus.exe will not start | Install .NET **10 Desktop Runtime x64** and extract the complete ZIP. |
-| Empty/failed desktop interface | Install or update WebView2 Evergreen; retain packaged Assets/UI/fonts and writable data storage. |
-| Launch blocked | Select the exact EXE and enable its effective outbound firewall block on all active profiles. Inbound, allow, disabled or another-version rules do not qualify. |
-| Firewall service/state error | Windows Firewall and Base Filtering Engine must be running and readable. LAB Plus does not change their settings. |
-| Update/restart pending | Fully close the game and relaunch through the matching new package; returning to the menu does not reload a DLL. |
+- Confirm that **Game executable** points to `DOOMEternalx64vk.exe`.
+- In DESRU, verify that the **outbound firewall blocking rule** is enabled for the selected game executable.
+- Close any already running instance of DOOM Eternal, then try **Launch game** again.
 
-The missing-rule message is:
+## SteamAPI error with a separate Downpatcher installation
 
-```text
-Launch blocked: enable firewall rule for the selected DOOM Eternal version(e.g. via DESRU).
-```
+If you downloaded a **separate copy of DOOM Eternal using Downpatcher** instead of replacing the game files in your original Steam installation, **start Steam and keep it running** before launching that copy through LAB Plus. This prevents the SteamAPI initialization error that can occur with standalone downpatched copies.
 
-## Viewer and HUD
+## LAB Plus says “Restart game”
 
-| Symptom | Check |
-| --- | --- |
-| Viewer enabled, no geometry | Current layer loaded at startup, recognized executable, loaded level, geometry toggles, filters and distance. Inspect the native log. |
-| Overlay absent in pause/menu or clipped by console | Intentional visibility behavior; test during gameplay. |
-| No Research metadata/HUD | Compatible meathook must already be loaded. Its support is separate from collision-profile recognition. |
-| No enemy HP panels | Enable **Enemy HP bars** specifically; the enemy table/HUD switch is separate. Restart if the layer was not loaded. The target needs a valid live position and may be occluded by walls. |
-| HUD is crowded | Hide unused groups or use `labplus_debughud_scale 0.8`. The window remains useful for detailed lists. |
-| Colors belong to the wrong group | Check the separate World/Triggers/Walls preferences; preserve custom colors rather than resetting everything. |
-| Slow rendering | Begin at 40 m, lower distance or hide unnecessary groups. A synthetic CPU improvement is not a guarantee of an FPS increase on every scene. |
+The game was started outside LAB Plus. Close it and use **Launch game** from the Viewer tab. Simply opening LAB Plus after starting the game is not enough.
 
-## Observations and commands
+## I changed a setting but nothing happened
 
-- **Unavailable timer/tech:** read its detail in Invisible numbers. Unsupported build, clock, ownership, animation or BATS configuration must not become a guessed zero.
-- **Equipment missing from the compact HUD:** unacquired/inactive/unavailable rows can be omitted there; inspect the window. Initialized counters do not prove acquisition.
-- **Several Sticky charge countdowns match:** expected during an empty-magazine reload; all missing charges return together.
-- **Interaction timer ends differently from control lock:** most rows are current-clip timers. Only the verified Praetor Suit Point asset on game 1.1 has Player lock semantics.
-- **Changed cvar list empty:** ordinary menu/profile settings are excluded, as are initial nondefault session preferences. Eligible changed values are separate from active noclip/notarget/god states.
-- **A cvar you did not type appears:** the game or another tool can change gameplay values. The list reports state, not who caused it.
-- **Unknown command:** use `labplus_` and keep the matching companion/layer/bridge active. LAB commands and Research commands have different prerequisites.
-- **Native cvars unavailable:** construction is audited only for 6.66 Rev 3; try a supported short action or the UI. Do not create variables with invented `set` commands.
-- **Completion lists a command after LAB Plus closes:** names can remain, but companion actions are inactive.
+You should be able to toggle settings while playing. Check that the game was launched through LAB Plus, that the relevant master switch is enabled, and that you're inside a loaded level rather than at a menu.
 
-Lighting Fix intentionally stays off on AMD, Intel, unknown GPUs and versions other than verified NVIDIA 1.0/1.1/2.0.
+If the missing information belongs to an advanced research tool, make sure Meathook was enabled through **DESRU → Cheats** before the game started.
 
-## Checkpoints and recordings
+## The collision overlay is empty
 
-Live checkpoint loading requires 6.66 Rev 3 / TAG1 / slot 3, the same account, Cloud off and all runtime checks. Offline restore instead requires both Steam and game closed. For an interrupted restore, preserve originals and retained plan paths; follow [Checkpoints and recovery](Checkpoints-and-recovery).
+1. Enable the main **Collision Viewer** switch.
+2. Turn on the geometry category you're looking for.
+3. Check that trigger **Types** filters aren't hiding the objects.
+4. Increase **View distance** or try **Outlines**.
+5. Return to a loaded level and check again.
 
-Route gaps can reflect pause, unreadable data or a jump. They are not filled with invented samples.
+## Research tools don't show live data
 
-## Report a reproducible problem
+Some research tools need Meathook. Enable it in **DESRU → Cheats**, then restart the game through LAB Plus. Data may be unavailable in menus or before the level finishes loading.
 
-Use [Issues](https://github.com/IlyaTsyganov/LAB-Plus/issues) with application version, game build, GPU/driver, enabled features, exact steps and relevant log excerpts. Locations are in [Data and migration](Data-and-migration). Review personal paths/account data before sharing.
+## Speedometers aren't visible
 
-Describe the actions you performed and what actually appeared on screen. Support is specific to each feature and game build.
+Make sure **LAB → Speedometers → Enabled** is on and at least one individual meter is visible. Confirm the meter isn't positioned off-screen and that you are actively playing.
+
+## Save or Load is disabled
+
+- Keep Steam open and disable **Steam Cloud** for DOOM Eternal.
+- Check your **Steam save folder** in the Saves tab.
+- Enter a campaign save slot in the game first.
+- Select exactly one checkpoint when loading.
+- If the operation still fails, check that the checkpoint belongs to the same Steam account and suitable game installation.
+
+## Need more help?
+
+Visit the [MDSR Discord community](https://discord.gg/dtDa9VZ). Describe the problem, the app version shown at the top of LAB Plus, and what you were doing when it happened.

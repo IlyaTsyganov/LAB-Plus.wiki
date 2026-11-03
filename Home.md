@@ -1,33 +1,40 @@
-# LAB Plus 0.8.10
+# LAB Plus
 
-LAB Plus is a Windows companion for researching and practising DOOM Eternal. Use the **LAB** tab for speedometers and gameplay display fixes, **Viewer** for collision and volumes, **Research** for observations and recordings, and **Saves** for checkpoint tools.
+**LAB Plus** is a Windows companion app for **DOOM Eternal**. It makes invisible geometry visible, helps you explore levels and movement, provides gameplay HUDs, and lets you keep a library of practice checkpoints.
 
-Start with [Installation and first launch](Installation-and-first-launch), then check [Compatibility](Compatibility) for your exact game executable. Download the complete Windows x64 package from [Releases](https://github.com/IlyaTsyganov/LAB-Plus/releases/latest) and run **LABPlus.exe**.
+[Download the latest release](https://github.com/IlyaTsyganov/LAB-Plus/releases/latest) · [First launch guide](Installation-and-first-launch) · [Console commands](Console-Commands)
 
-## Guides
+## Start here
 
-| What you want to do | Guide |
+If you're using LAB Plus for the first time, follow [Installation & First Launch](Installation-and-first-launch). The essential setup is simple:
+
+1. Extract the full release archive and run `LABPlus.exe`.
+2. Select your DOOM Eternal executable and prepare the firewall rule using DESRU.
+3. Launch the game with **Launch game** in LAB Plus.
+4. Turn the features you want on or off as you play.
+
+**You don't need to restart the game whenever you change a setting.** Once the game was launched through LAB Plus, features can be switched and adjusted while it's running.
+
+Some advanced tools need **Meathook**, which is enabled through **DESRU → Cheats**. See [First launch](Installation-and-first-launch#using-meathook-with-desru).
+
+## Explore LAB Plus
+
+| Tab | What you can do |
 | --- | --- |
-| Configure speedometers, input protection, red-screen opacity or MR/cvars | [LAB](LAB) |
-| See enemy HP, cooldowns, powerups, sync timers and technique states | [Invisible numbers](Invisible-numbers) |
-| Inspect world collision, triggers and invisible walls | [Collision viewer](Collision-viewer) |
-| Filter trigger types and identify a volume under the crosshair | [Trigger filters and volume inspector](Trigger-filters-and-volume-inspector) |
-| Record a route and markers | [Research timeline](Research-timeline) |
-| Compare movement attempts, colliders and support angles | [Movement Lab and surface projections](Movement-Lab-and-surface-projections) |
-| Explore references or compare before/after level observations | [Entity links and level comparison](Entity-links-and-level-comparison) |
-| Inspect encounter managers and their HUD | [Active encounters](Active-encounters) |
-| Save annotated locations and return data | [Research points](Research-points) |
-| Manage real checkpoint archives and recovery | [Checkpoints and recovery](Checkpoints-and-recovery) |
-| Find exact command names and ranges | [Console commands and cvars](Console-commands-and-cvars) |
-| Locate preferences, recordings and logs | [Data and migration](Data-and-migration) |
-| Diagnose a problem | [Troubleshooting](Troubleshooting) |
+| [Viewer](Collision-Viewer) | Reveal world collision, triggers and invisible walls; change how geometry looks. |
+| [Research](Research-Tools) | Record movement, compare attempts, examine encounters and see gameplay information. |
+| [Saves](Saves) | Archive and load checkpoints for repeatable practice. |
+| [LAB](LAB-Features) | Display speedometers, use Lighting Fix and adjust game options. |
 
-## Important distinctions
+You can also control many features without leaving the game using [Console Commands](Console-Commands).
 
-Collision support covers 22 recognized executable profiles; this does not mean every timer or Research feature supports all 22. Compatible meathook is required for Research observations/HUD and its console commands, and is not bundled.
+## Where should I begin?
 
-On game 1.1, the supported Praetor Suit Point pickup has a **Player lock** timer until control returns. Other supported interactions show **current-clip** timers.
+**Want to see invisible geometry?** Open [Collision Viewer](Collision-Viewer).  
+**Practicing a jump or route?** Start with [Movement lab](Research-Tools#movement-lab).  
+**Repeating a difficult section?** Try [Saves](Saves).  
+**Need on-screen speed or timers?** Explore [LAB Features](LAB-Features) and [Invisible numbers](Research-Tools#invisible-numbers).
 
-Restart the game completely after first enabling a native feature or updating the layer. Keep the whole extracted package together.
+Have a problem? Check [Troubleshooting](Troubleshooting) or visit [MDSR Discord](https://discord.gg/dtDa9VZ).
 
-LAB Plus is an unofficial community tool. Source is GPL-3.0; third-party components and game-derived assets retain their respective notices and ownership.
+*LAB Plus is an unofficial community tool and is not affiliated with id Software or Bethesda.*

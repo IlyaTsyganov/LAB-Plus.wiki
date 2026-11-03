@@ -1,45 +1,55 @@
-# Installation and first launch
+# Installation & First Launch
 
-## Requirements
+This guide walks you through the first setup. Once the game is running through LAB Plus, you can turn features on and off without restarting DOOM Eternal.
 
-- Windows x64 and a [recognized DOOM Eternal executable](Compatibility).
-- [.NET 10 Desktop Runtime x64](https://dotnet.microsoft.com/en-us/download/dotnet/10.0), rather than only the base .NET runtime.
-- [Microsoft Edge WebView2 Evergreen Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/).
-- A working Vulkan driver.
-- For Research metadata, Research HUD and its console commands: a compatible, already-loaded meathook. It is not included in the package.
+## 1. Install LAB Plus
 
-## Install
+1. Visit [LAB Plus Releases](https://github.com/IlyaTsyganov/LAB-Plus/releases/latest).
+2. Download the **Windows x64 ZIP** archive from the latest release.
+3. Extract **everything** from the archive into a folder.
+4. Run `LABPlus.exe` from that folder.
 
-1. Download the Windows x64 ZIP from [Releases](https://github.com/IlyaTsyganov/LAB-Plus/releases/latest).
-2. If a checksum file is supplied, compare it with `Get-FileHash .\your-downloaded-file.zip -Algorithm SHA256`.
-3. Extract **all files** to a writable folder. Preserve the relative locations of Assets, Native, runtimes, libraries and licenses.
-4. Run **LABPlus.exe**. Do not copy the EXE out of its package folder.
+Keep the included files and subfolders together. Don't copy the EXE to a different location on its own.
 
-The desktop interface uses packaged local assets. Rendering it does not require an internet connection.
+LAB Plus requires **Windows x64**, **.NET 10 Desktop Runtime (x64)** and **Microsoft Edge WebView2 Runtime**. If Windows reports a missing runtime, install it and start LAB Plus again.
 
-## Select and launch the game
+## 2. Select DOOM Eternal
 
-1. On **Viewer**, use the folder button beside **Launch game** to select the actual `DOOMEternalx64vk.exe`.
-2. Enable an outbound Windows Firewall block for that exact executable, for example through DESRU.
-3. Enable the features you want. Geometry is configured on Viewer; speedometers and display fixes are on LAB; additional observations are on Research.
-4. Launch through LAB Plus and load a level. Keep the companion running.
+1. Open the **Viewer** tab.
+2. Next to **Game executable**, click the folder button.
+3. Select `DOOMEternalx64vk.exe` in your DOOM Eternal installation folder.
+4. Verify that the selected path is the version you want to launch.
 
-The launch check applies even if Collision Viewer and all other optional layers are off. A rule for another installed version, an inbound rule or a disabled rule is insufficient. LAB Plus checks firewall state and does not create or change rules.
+## 3. Set up the firewall rule in DESRU
 
-If the rule is missing, the message is:
+LAB Plus checks that an enabled **outbound firewall block** exists for the selected DOOM Eternal executable. It won't change your firewall settings automatically.
 
-```text
-Launch blocked: enable firewall rule for the selected DOOM Eternal version(e.g. via DESRU).
-```
+Use [DESRU](https://github.com/bowsr/DESRU/releases/latest) to configure the firewall rule for your selected game installation. If the rule is missing or disabled, LAB Plus will block the game launch and show a message explaining what to fix.
 
-The launcher also needs Windows Firewall and Base Filtering Engine services and effective coverage for the active network profiles.
+## Using Meathook with DESRU
 
-## Updating and restarting
+**Meathook is enabled through DESRU, not through a separate LAB Plus installer.** In DESRU, open **Cheats** and install/enable Meathook for the game you plan to use.
 
-**Fully exit the game** before first loading a newly enabled native feature or replacing its DLL. Returning to the menu does not reload the layer. Install the complete new package, run its LABPlus.exe and relaunch the selected game.
+You only need Meathook for **certain research features, in-game information and console controls**. The basic LAB speedometers and their settings are separate from those research integrations.
 
-Once the correct layer is loaded, display preferences can update while the game runs. A restart/update-pending message means the running game still needs the matching layer.
+For the smoothest setup, enable Meathook in DESRU **before** starting DOOM Eternal through LAB Plus. If you don't use those advanced tools, you can leave Meathook off.
 
-Lighting Fix only applies to verified 1.0, 1.1 and 2.0 on NVIDIA. It stays off on AMD, Intel, unknown hardware and other game versions; see [Compatibility](Compatibility).
+## 4. Launch the game
 
-See [LAB](LAB), [Invisible numbers](Invisible-numbers) or [Troubleshooting](Troubleshooting) for the next step.
+The highlighted controls below are the four settings you use most often on your first launch.
+
+![Selecting the game executable and launching through LAB Plus](images/01-install-launch.png)
+
+*To start: **1** open the executable picker, **2** confirm the selected game path, **3** enable Collision Viewer if you want geometry, then **4** click **Launch game**.*
+
+1. Keep LAB Plus open.
+2. Click **Launch game** on the **Viewer** tab.
+3. Once the game starts, use the **Viewer**, **Research**, **Saves** and **LAB** tabs as needed.
+
+**Important:** Start the game using LAB Plus, not directly from Steam. If DOOM Eternal was already running outside LAB Plus, close it and relaunch through the app.
+
+You can enable or disable features, change colors, adjust speedometers and show or hide HUD elements **while the game is running**. Turning an option off removes that feature's on-screen output.
+
+## What next?
+
+Start with [Collision Viewer](Collision-Viewer), or explore the [LAB tab](LAB-Features) for speedometers. Check [Troubleshooting](Troubleshooting) if a feature doesn't appear.
