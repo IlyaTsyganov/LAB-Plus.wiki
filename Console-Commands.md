@@ -62,7 +62,9 @@ labplus_inspector_show 1
 | `labplus_recording_clear` | `—` | Start a new research session |
 | `labplus_markers_add` | `text` | Add a named marker to the current recording |
 | `labplus_trigger_set` | `class 0/1` | Show/hide one exact trigger class |
-| `labplus_load_last_save` | `—` | Load the most recently saved compatible checkpoint to the current slot |
+| `labplus_position` | `0 or 1` | Show or hide player coordinates in the Debug HUD |
+| `labplus_angles` | `0 or 1` | Show or hide player view angles in the Debug HUD |
+| `labplus_load_last_save` | `—` | Reload the last successfully loaded LAB Plus archive for the current Steam account, game patch and campaign |
 
 **Examples:**
 
@@ -78,6 +80,8 @@ labplus_load_last_save
 ```
 
 For `labplus_trigger_set`, replace `class` with an exact trigger class name shown in **Viewer → Triggers → Types**, followed by `0` or `1`.
+
+Load an archive from **Saves** before using `labplus_load_last_save`. You can enter the command in the console or bind it to an in-game key.
 
 ## LAB speedometer commands
 

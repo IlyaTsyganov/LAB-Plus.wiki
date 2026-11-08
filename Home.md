@@ -21,8 +21,8 @@ Some advanced tools need **Meathook**, which is enabled through **DESRU → Chea
 
 | Tab | What you can do |
 | --- | --- |
-| [Viewer](Collision-Viewer) | Reveal world collision, triggers and invisible walls; change how geometry looks. |
-| [Research](Research-Tools) | Record movement, compare attempts, examine encounters and see gameplay information. |
+| [Viewer](Collision-Viewer) | Reveal world collision, projectile collision, triggers and invisible walls. |
+| [Research](Research-Tools) | Record movement, compare attempts, preview finishers and inspect gameplay information. |
 | [Saves](Saves) | Archive and load checkpoints for repeatable practice. |
 | [LAB](LAB-Features) | Display speedometers, use Lighting Fix and adjust game options. |
 

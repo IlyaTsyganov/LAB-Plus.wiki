@@ -10,7 +10,7 @@ Check these common issues before changing or reinstalling anything.
 
 ## SteamAPI error with a separate Downpatcher installation
 
-If you downloaded a **separate copy of DOOM Eternal using Downpatcher** instead of replacing the game files in your original Steam installation, **start Steam and keep it running** before launching that copy through LAB Plus. This prevents the SteamAPI initialization error that can occur with standalone downpatched copies.
+LAB Plus starts Steam when needed, including when launching a separate Downpatcher installation. If a SteamAPI error appears, check that Steam has finished starting and that you're signed in, then try **Launch game** again.
 
 ## LAB Plus says “Restart game”
 
@@ -29,6 +29,10 @@ If the missing information belongs to an advanced research tool, make sure Meath
 3. Check that trigger **Types** filters aren't hiding the objects.
 4. Increase **View distance** or try **Outlines**.
 5. Return to a loaded level and check again.
+
+## OBS captures the game but the LAB Plus overlay is missing
+
+Use your existing **Game Capture** source and launch DOOM Eternal through LAB Plus. Fullscreen is supported. LAB Plus draws before OBS captures the frame when the OBS Vulkan layer is enabled and Vulkan Loader 1.3.295 or newer is available. Restart DOOM Eternal through LAB Plus after changing the setup so the game picks up the layer order.
 
 ## Research tools don't show live data
 

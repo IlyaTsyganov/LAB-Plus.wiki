@@ -4,15 +4,15 @@ The **Research** tab opens individual windows for exploring movement, levels and
 
 Some research features require **Meathook**, which you can enable in **DESRU → Cheats** before launching the game through LAB Plus. These requirements concern the tools' data, not the ability to toggle their settings while playing.
 
-![The seven research tools available in LAB Plus](images/04-research-tools.png)
+![Research tools with Finisher Visualizer highlighted](images/04-research-tools.png)
 
-*Open the tool you need from the Research tab. Each tool has its own window and settings.*
+*Open **1** Finisher Visualizer or another tool from the Research tab. Each tool has its own window and settings.*
 
 ## Movement lab
 
 ![Movement Lab attempt comparison](images/12-movement-compare.png)
 
-*For a movement attempt, **1** enter its name and start recording, **2** set the outcome, **3** choose the plot projection, **4** align starts for comparison, or **5** open Surface projections.*
+*For a movement attempt, **1** enter its name and start recording, **2** set the outcome, **3** choose the plot projection, **4** align starts, **5** open Surface projections, or **6** show coordinates and angles in-game.*
 
 Use **Movement lab** to record attempts, compare different routes, and understand how you moved.
 
@@ -31,6 +31,7 @@ You can compare **up to six attempts** at once. The route plot supports differen
 - **Show player collider:** Visualizes your player's collision shape.
 - **Show compared paths in game:** Places selected attempts in the level.
 - **Follow aimed volume:** Keeps track of the object you're aiming at.
+- **Show coordinates in game / Show angles in game:** Display player coordinates or view angles in the Debug HUD.
 - **Align starts (plot):** Makes comparison plots easier to read.
 - **Export CSV:** Saves the attempt data for later analysis.
 
@@ -96,24 +97,36 @@ You can search the results, highlight all changed volumes, save the pair and exp
 
 Use the search field to find an encounter, enable **Show inactive managers** if needed, and turn on **Show in-game HUD** to display the information while playing.
 
+## Finisher Visualizer
+
+![Finisher Visualizer showing an automatic Glory Kill preview and both color legends](images/22-finisher-visualizer.png)
+
+*Use **1** to enable the visualizer, **2** to choose a mode and **3** to pick an animation or follow Automatic. **4** explains the preview colors and **5** opens the full guide.*
+
+Open **Research → Finisher Visualizer**, enable it and aim at a living enemy. The preview shows where to stand for **Glory Kill** or **Chainsaw**. In Glory Kill mode, body colors show which aim areas select an animation from your current position. Blue covers torso or general upper-body animations, orange marks separately selectable head or limb animations, and purple marks lower-body animations. Chainsaw mode shows standing zones. Use the separate zone legend to check whether a position fits the current choice.
+
+Use **Automatic** to follow the game's current choice or select an animation to inspect its zone. Final selection depends on the game and the conditions at activation. Unequip **Seek and Destroy** when using the Glory Kill preview to stay within the supported range.
+
 ## Invisible numbers
 
 ![Invisible numbers HUD options and observations](images/17-invisible-numbers.png)
 
-*Select the information you want to see: **1** Enemy HUD, **2** Enemy HP bars, **3** Timer HUD and **4** Speedrun tech HUD.*
+*Select the information you want to see: **1** Enemy HUD, **2** Enemy HP bars, **3** Timer HUD and **4** Speedrun tech HUD. **5** shows the Multi Heat Blast count.*
 
 **Invisible numbers** gives you useful gameplay information that DOOM Eternal normally keeps hidden. Each HUD has its own switch, so you can display only what you need.
 
 | Option | What appears |
 | --- | --- |
 | **Enemy HUD** | Living enemies grouped by encounter and their health values. |
-| **Enemy HP bars** | Health bars above enemies, including current and maximum HP information. |
+| **Enemy HP bars** | Current and maximum HP above enemies, with a Glory Kill stagger threshold where available. |
 | **Timer HUD** | Countdown information for equipment, powerups, weapon mods and animations. |
-| **Speedrun tech HUD** | Status indicators for techniques such as BATS and Fast DBlade. |
+| **Speedrun tech HUD** | Status indicators for techniques such as BATS, inverse BATS with the Plasma Rifle and Fast DBlade, plus the Multi Heat Blast count. |
 
 Timer information can include grenades, flamethrower, Sticky Bomb charges, powerups and player interaction animations. The display distinguishes **ready**, **active**, **cooldown** and **not yet acquired** states when those states are available.
 
-A stagger / glory-kill timer may appear for enemies when available. In-game timer and encounter displays can be enabled or disabled during the same game session.
+When a Glory Kill stagger threshold is available, the bar marks it and shows the HP value in parentheses after maximum HP. A stagger countdown may appear while a Glory Kill is available. Khan Maykr, Samur Maykr and the Dark Lord show HP for the active phase. The Icon of Sin displays separate bars for its body parts in both phases, visible through its body.
+
+**Multi Heat Blast** shows the number of blasts from the most recent activation. The count stays visible when you switch weapons and resets when you reload a checkpoint. In-game timer and encounter displays can be enabled or disabled during the same game session.
 
 ## Research points
 

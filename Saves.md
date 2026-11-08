@@ -8,15 +8,15 @@
 2. Disable **Steam Cloud** for DOOM Eternal.
 3. Start DOOM Eternal using **Launch game** in LAB Plus.
 4. Open a campaign save slot in the game.
-5. If requested, use **Choose Steam save folder** at the bottom of the Saves tab.
+5. If requested, use **Choose Steam save folder** near the top of the Saves tab.
 
-Some in-game checkpoint operations require **Meathook**, which is enabled through **DESRU → Cheats**.
+Some in-game checkpoint operations require **Meathook**, which is enabled through **DESRU → Cheats**. Saves works with Collision Viewer turned off.
 
 ## Save a practice checkpoint
 
 ![Choosing a Steam save folder and archiving a checkpoint](images/19-saves-library.png)
 
-*When saving a checkpoint, **1** choose the Steam save folder if needed, **2** enter an optional name, and **3** click Save after the game has completed a checkpoint.*
+*Use **1** to choose the Steam save folder, **2** to enter an optional name, and **3** to save. Click **4** to sort by creation date or drag **5** to resize the list.*
 
 1. Play until the game has completed a checkpoint/autosave.
 2. Open **Saves** in LAB Plus.
@@ -24,7 +24,7 @@ Some in-game checkpoint operations require **Meathook**, which is enabled throug
 4. Select the category where you want it stored.
 5. Click **Save**.
 
-LAB Plus archives the **latest completed checkpoint**. It doesn't make a new save at the exact instant you click the button.
+LAB Plus archives the **latest completed checkpoint**, including the ammo, health and armor recorded there. If a level has no working checkpoint when it starts or resets, ammo may restore incorrectly.
 
 You can also archive a completed checkpoint when the game is at the loading prompt before entering a level.
 
@@ -32,30 +32,34 @@ You can also archive a completed checkpoint when the game is at the loading prom
 
 ![Selecting an existing checkpoint and loading it into the open slot](images/20-saves-load.png)
 
-*To load a checkpoint, **1** select one archive, **2** narrow the list with search or categories if needed, and **3** click Load. The destination is the campaign slot currently open in the game.*
+*To load a checkpoint, **1** select one archive. Use **2** to narrow the list by search or category and **3** to load it into the open campaign slot.*
 
 1. Enter the campaign save slot that should receive the checkpoint.
 2. Open **Saves** and select **one** saved checkpoint.
-3. Click **Load**.
+3. Click **Load** above the list.
 4. Return to the game, and continue when the loading screen reaches **100%**.
 
-Loading replaces the current campaign slot's checkpoint with the selected archive. Be sure you want to load it into that slot. Archived checkpoints must belong to the matching Steam account and game installation.
+Loading replaces the current campaign slot's checkpoint with the selected archive. Be sure you want to load it into that slot. You can load a compatible archive before reaching a new checkpoint in the session. The archive must match your Steam account, game patch and campaign. If the game is at its initial loading prompt, enter the level so the queued load can start.
+
+To repeat a successful load from the game, use [`labplus_load_last_save`](Console-Commands#research-hud-and-saves-commands).
 
 ## Organize checkpoints
 
-![Moving and organizing selected checkpoint archives](images/21-saves-categories.png)
+![Category menu with custom categories and their trash buttons](images/21-saves-categories.png)
 
-*To organize checkpoints, **1** choose Move to…, **2** select an existing category or **3** create a new one. **4** changes the order of selected checkpoints.*
+*Open **1** Categories and choose **2** a category. Use **3** to remove a custom category or **4** to create one.*
 
 | Control | What it does |
 | --- | --- |
 | **Categories** | Keep checkpoints grouped by level or practice goal. |
 | **Move to…** | Move one or several selected archives into a category. |
-| **Up / Down** | Arrange checkpoints in the order you prefer. |
+| **Up / Down** | Arrange checkpoints while the list is in manual order. |
 | **Search** | Find checkpoints by their names. |
 | **Delete** | Remove selected archives from LAB Plus without deleting the active game's save. |
 
-You can select multiple items to **Move** or **Delete**; **Load** needs exactly one selected checkpoint.
+Use the action buttons above the list. You can select multiple items for **Move to…** or **Delete**. **Load** requires one selected checkpoint. To remove a custom category, click its trash button in **Categories**. Its checkpoints move to **Uncategorized**.
+
+Click **Checkpoint**, **Campaign** or **Created** to cycle through ascending, descending and manual order. Choose **Created** in ascending order to put new saves at the bottom. Drag the bottom edge of the list to resize it. LAB Plus remembers the height and sort order. Use the mouse wheel to scroll the page, or hold **Shift** to scroll inside the list.
 
 ## Example: practicing one difficult jump
 

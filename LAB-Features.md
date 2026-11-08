@@ -42,9 +42,9 @@ For speedometer commands, see [Console Commands](Console-Commands#lab-speedomete
 
 ## Game options
 
-![Lighting, Q/E input fix, driver-line display and red screen opacity](images/06-lab-options.png)
+![Game options with the checkpoint and mission reset delay control](images/06-lab-options.png)
 
-*Game options: **1** Lighting Fix, **2** Q/E + Modbot fix, **3** Hide AMD driver line and **4** Red screen opacity. Each setting can be adjusted independently.*
+*Game options include **1** Lighting Fix, **2** Q/E + Modbot fix, **3** Remove checkpoint and mission reset delay, **4** Hide AMD driver line and **5** Red screen opacity.*
 
 ## Lighting Fix
 
@@ -57,6 +57,10 @@ Keep the game running through LAB Plus, then turn the option on or off as needed
 This helps prevent a specific input problem: holding a key bound to **Q** or **E** when opening the Modbot can unintentionally move between weapon tabs.
 
 Turn on **Q/E + Modbot fix** to protect against that accidental repeated input. It does not remap your keys or add a separate FPS limiter.
+
+## Remove checkpoint and mission reset delay
+
+Enable **LAB → Game options → Remove checkpoint and mission reset delay** to bypass the pause-menu timers for **Load Checkpoint** and **Reset Mission**. The option applies to supported DOOM Eternal patches from 2.0 onward. Patches 1.0 and 1.1 already allow these actions without the timers.
 
 ## Hide AMD driver line
 

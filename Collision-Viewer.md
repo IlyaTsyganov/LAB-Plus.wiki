@@ -13,23 +13,32 @@ You can turn the viewer and each category on or off without restarting the game.
 
 ## Geometry controls
 
-![World collision, triggers, invisible walls and rendering options](images/02-viewer-geometry.png)
+![Geometry controls with the Projectile Collision mode set to All clips](images/02-viewer-geometry.png)
 
-*Choose which geometry to display: **1** World collision, **2** Triggers and **3** Invisible walls. Use **4** to switch between Outlines and Filled, and **5** to adjust the viewing distance.*
+*Use **1** World collision, **2** the Projectile collision mode, **3** Triggers and **4** Invisible walls to set up the overlay. Use **5** for the draw style and **6** for view distance.*
 
 | Setting | Purpose |
 | --- | --- |
 | **World collision** | Shows collision surfaces and shapes that affect player movement. |
+| **Projectile collision** | Shows surfaces that block shots. Choose a mode beneath the toggle. |
 | **Triggers** | Shows regions that can activate game events or interactions. |
 | **Invisible walls** | Shows hidden boundaries and barriers. |
 | **Disabled volumes** | Makes inactive volumes visible so you can inspect them. |
 | **Recent changes** | Highlights volumes whose state has changed recently. |
 
-The three main geometry categories have independent visibility and color controls. You can show them together, or isolate one category when the screen becomes crowded.
+World collision, Projectile collision, Triggers and Invisible walls have independent visibility and color controls. You can show them together, or isolate one category when the screen becomes crowded.
+
+### Projectile collision modes
+
+| Mode | What it shows |
+| --- | --- |
+| **SHOTCLIP only** | Surfaces that block shots and let the player through. |
+| **Trim overlap** | Shot-only geometry with sections hidden where they lie inside verified solid world geometry. This mode is experimental. |
+| **All clips** | Shot-only surfaces and static surfaces that block both shots and the player. With **World collision** enabled, shared surfaces have a fine dashed projectile outline. |
 
 ### Colors and transparency
 
-Use the **Color** selector under a geometry category to make it easy to recognize. **Fill opacity** controls how transparent its filled surfaces appear. You can choose different colors for world collision, triggers and invisible walls.
+Use the **Color** selector under a geometry category to make it easy to recognize. **Fill opacity** controls how transparent its filled surfaces appear. You can choose different colors for world collision, projectile collision, triggers and invisible walls.
 
 For example, use a bright color for triggers and a less intense fill for collision surfaces to keep the playable route visible.
 
