@@ -120,9 +120,9 @@ Use **Automatic** to follow the game's current choice or select an animation to 
 | **Enemy HUD** | Living enemies grouped by encounter and their health values. |
 | **Enemy HP bars** | Current and maximum HP above enemies, with a Glory Kill stagger threshold where available. |
 | **Timer HUD** | Countdown information for equipment, powerups, weapon mods and animations. |
-| **Speedrun tech HUD** | Status indicators for techniques such as BATS, inverse BATS with the Plasma Rifle and Fast DBlade, plus the Multi Heat Blast count. |
+| **Speedrun tech HUD** | Status indicators for techniques such as BATS, Combat Swap Chain and Fast DBlade, plus the Multi Heat Blast count. |
 
-Timer information can include grenades, flamethrower, Sticky Bomb charges, powerups and player interaction animations. The display distinguishes **ready**, **active**, **cooldown** and **not yet acquired** states when those states are available.
+Timer information can include grenades, Flame Belch, Sticky Bomb charges, powerups and player interaction animations. The display distinguishes **ready**, **active**, **cooldown** and **not yet acquired** states when those states are available.
 
 When a Glory Kill stagger threshold is available, the bar marks it and shows the HP value in parentheses after maximum HP. A stagger countdown may appear while a Glory Kill is available. Khan Maykr, Samur Maykr and the Dark Lord show HP for the active phase. The Icon of Sin displays separate bars for its body parts in both phases, visible through its body.
 
