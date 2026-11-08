@@ -15,7 +15,7 @@ You can turn the viewer and each category on or off without restarting the game.
 
 ![Geometry controls with the Projectile Collision mode set to All clips](images/02-viewer-geometry.png)
 
-*Use **1** World collision, **2** the Projectile collision mode, **3** Triggers and **4** Invisible walls to set up the overlay. Use **5** for the draw style and **6** for view distance.*
+*Toggle **World collision** **(1)**. With **Projectile collision** enabled, choose a mode from its dropdown **(2)**. Toggle **Triggers** **(3)** or **Invisible walls** **(4)** as needed. Pick **Outlines** or **Filled** **(5)** and set the **View distance** **(6)**.*
 
 | Setting | Purpose |
 | --- | --- |
@@ -54,7 +54,7 @@ If the screen is too busy, switch to **Outlines** or reduce the viewing distance
 
 ![Filtering trigger types by class](images/08-trigger-classes.png)
 
-*In the Types window, **1** search for a trigger class, **2** select its visibility checkbox, or use **3** Show listed and **4** Hide listed to change all filtered entries.*
+*Use the search field **(1)** to find a trigger class and its checkbox **(2)** to control visibility. **Show listed** **(3)** and **Hide listed** **(4)** apply to the filtered list.*
 
 Click **Types** underneath **Triggers** to choose exactly which trigger classes and folders appear.
 
@@ -67,13 +67,13 @@ Changes apply while the game runs and are saved automatically. **Show listed** a
 
 ![Filtering nested trigger folders](images/09-trigger-paths.png)
 
-*To filter nested paths, **1** search for a folder, **2** choose its parent trigger class, then adjust **3** the `props/` folder and **4** its `weapons/` subfolder.*
+*Search for a path such as `props` **(1)**. Expand the class **(2)** and its path branches to find the `props/` **(3)** and `weapons/` **(4)** checkboxes.*
 
 ## Volume inspector
 
 ![Volume inspector, disabled volumes and recent changes](images/03-volume-inspector.png)
 
-*For closer inspection, **1** enable Volume inspector and **2** adjust its color and fill opacity. **3** shows disabled volumes; **4** highlights recent changes.*
+*Enable **Volume inspector** **(1)**, then set its **Color** and **Fill opacity** **(2)**. **Disabled volumes** **(3)** and **Recent changes** **(4)** are separate overlay controls.*
 
 **Volume inspector** helps identify what you're looking at:
 

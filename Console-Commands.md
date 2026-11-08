@@ -6,7 +6,7 @@ LAB Plus can be controlled from the **DOOM Eternal console**, as well as from it
 
 ![Built-in Help window showing LAB Plus console commands](images/07-help-commands.png)
 
-*To find a command in LAB Plus, **1** open Help, **2** select the Commands tab, and **3** close the window when you are finished.*
+*Click **Help** **(1)** and open the **Commands** tab **(2)**. Click **Close** **(3)** to return to LAB Plus.*
 
 - Start DOOM Eternal through **LAB Plus**.
 - For the research-side `labplus_` commands and cvars, enable **Meathook in DESRU → Cheats** before launching the game.

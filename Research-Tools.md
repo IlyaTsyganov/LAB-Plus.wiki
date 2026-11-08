@@ -6,13 +6,13 @@ Some research features require **Meathook**, which you can enable in **DESRU →
 
 ![Research tools with Finisher Visualizer highlighted](images/04-research-tools.png)
 
-*Open **1** Finisher Visualizer or another tool from the Research tab. Each tool has its own window and settings.*
+*The **Finisher Visualizer** card **(1)** opens the Glory Kill and Chainsaw controls.*
 
 ## Movement lab
 
 ![Movement Lab attempt comparison](images/12-movement-compare.png)
 
-*For a movement attempt, **1** enter its name and start recording, **2** set the outcome, **3** choose the plot projection, **4** align starts, **5** open Surface projections, or **6** show coordinates and angles in-game.*
+*Name and start an attempt **(1)**, then choose its **Result** **(2)**. Use the projection selector **(3)** and **Align starts (plot)** **(4)** to compare attempts. **Surface projections…** **(5)** opens the support-plane view. The two checkboxes **(6)** show player coordinates and view angles in-game.*
 
 Use **Movement lab** to record attempts, compare different routes, and understand how you moved.
 
@@ -39,13 +39,13 @@ The tool also displays movement measurements. Open **Surface projections…** to
 
 ![Support plane projections and angle options](images/13-surface-projections.png)
 
-*Inspect a support plane by **1** choosing a live or recorded sample, **2** holding the sample if needed, and **3** showing its angles in the game. **4** displays the XY, XZ and YZ projections.*
+*Choose **Live / last gameplay sample** or **Selected attempt time** **(1)**. Use **Hold this sample** **(2)** to keep the current sample and **Show angles in game HUD** **(3)** to display the surface angles in-game. The panels **(4)** show the XY, XZ and YZ projections.*
 
 ## Research timeline
 
 ![Starting a research timeline and adding a marker](images/10-timeline-record.png)
 
-*To record an observation, **1** start recording, **2** enter a marker note and **3** add the marker. Use **4** New session when you want a fresh timeline.*
+*Click **Start recording** **(1)**. To mark an observation, enter a note **(2)** and click **Add marker** **(3)**. **New session** **(4)** begins a separate timeline.*
 
 **Research timeline** records events and player movement as you explore a level. It helps answer questions such as “what changed after I pressed this?” or “where did I go during this attempt?”
 
@@ -57,15 +57,15 @@ The tool also displays movement measurements. Open **Surface projections…** to
 
 Use **New session** to begin with a fresh timeline. Turning off recording doesn't erase the session.
 
-![Searching the research timeline and exporting results](images/11-timeline-review.png)
+![Research timeline filtered to the Lift gate marker, with the Export CSV button highlighted](images/11-timeline-review.png)
 
-*To review your recording, **1** search events, **2** choose whether to include position samples, and **3** export the results to CSV.*
+*Use the search field **(1)** to filter the on-screen list. **Include position samples** **(2)** also shows recorded positions in that list. **Export CSV** **(3)** saves the full session, including events outside the current filter.*
 
 ## Entity links
 
 ![Entity links window showing observed connections](images/14-entity-links.png)
 
-*Find relationships by **1** searching for an entity, **2** enabling Follow crosshair if useful, **3** fitting the graph to the window, and **4** exporting the result as JSON.*
+*Search by entity, class or ID **(1)**. **Follow crosshair** **(2)** follows the volume you aim at, **Fit graph** **(3)** fits the current graph to the view, and **Export JSON…** **(4)** saves the observed entity links.*
 
 **Entity links** lets you explore relationships between objects observed in a level.
 
@@ -73,9 +73,9 @@ Select an object from the list, follow its connections in the graph, and use zoo
 
 ## Level comparison
 
-![Comparing before and after level states](images/15-level-comparison.png)
+![Level Comparison controls before either snapshot has been captured](images/15-level-comparison.png)
 
-*Compare an action by **1** capturing Before, **2** capturing After, and **3** choosing the outline/highlight options. Use **4** to export the changes.*
+*Click **Capture BEFORE** **(1)**, perform the action in-game, then click **Capture AFTER** **(2)**. The highlight and outline controls **(3)** display changed volumes in-game. **Export changes…** **(4)** saves the comparison.*
 
 Use **Level comparison** to see what changed after a particular action. This is helpful when investigating switches, triggers or scripted sequences.
 
@@ -99,9 +99,9 @@ Use the search field to find an encounter, enable **Show inactive managers** if 
 
 ## Finisher Visualizer
 
-![Finisher Visualizer showing an automatic Glory Kill preview and both color legends](images/22-finisher-visualizer.png)
+![Finisher Visualizer controls set to Glory Kill with an automatic animation and both color legends](images/22-finisher-visualizer.png)
 
-*Use **1** to enable the visualizer, **2** to choose a mode and **3** to pick an animation or follow Automatic. **4** explains the preview colors and **5** opens the full guide.*
+*Turn on **Enable visualizer** **(1)**, select a **Mode** **(2)**, and choose **Automatic** or a specific **Animation** **(3)**. The two legends **(4)** explain the body and standing-zone colors. Click **Read the full guide** **(5)** for the selection rules.*
 
 Open **Research → Finisher Visualizer**, enable it and aim at a living enemy. The preview shows where to stand for **Glory Kill** or **Chainsaw**. In Glory Kill mode, body colors show which aim areas select an animation from your current position. Blue covers torso or general upper-body animations, orange marks separately selectable head or limb animations, and purple marks lower-body animations. Chainsaw mode shows standing zones. Use the separate zone legend to check whether a position fits the current choice.
 
@@ -109,9 +109,9 @@ Use **Automatic** to follow the game's current choice or select an animation to 
 
 ## Invisible numbers
 
-![Invisible numbers HUD options and observations](images/17-invisible-numbers.png)
+![Invisible Numbers window with four HUD toggles and an example Multi Heat Blast count of 3](images/17-invisible-numbers.png)
 
-*Select the information you want to see: **1** Enemy HUD, **2** Enemy HP bars, **3** Timer HUD and **4** Speedrun tech HUD. **5** shows the Multi Heat Blast count.*
+*Use **Enemy HUD** **(1)**, **Enemy HP bars** **(2)**, **Timer HUD** **(3)** and **Speedrun tech HUD** **(4)** to control what appears in-game. The **Multi Heat Blast** row **(5)** shows three blasts in the example.*
 
 **Invisible numbers** gives you useful gameplay information that DOOM Eternal normally keeps hidden. Each HUD has its own switch, so you can display only what you need.
 
@@ -132,7 +132,7 @@ When a Glory Kill stagger threshold is available, the bar marks it and shows the
 
 ![Research point capture, editing and copied location information](images/18-research-points.png)
 
-*To keep a location, **1** capture a new point, **2** edit its name, category or notes, and **3** save your changes. **4** copies a return command for the selected point.*
+*Click **Capture new point** **(1)**, edit its name, category or notes **(2)**, then click **Save edits** **(3)**. **Copy return command** **(4)** copies the command for the selected point.*
 
 Use **Research points** to save a particular position and viewing direction with your own notes.
 

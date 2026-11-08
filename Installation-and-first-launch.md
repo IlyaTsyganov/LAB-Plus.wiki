@@ -40,7 +40,7 @@ The highlighted controls below are the four settings you use most often on your 
 
 ![Selecting the game executable and launching through LAB Plus](images/01-install-launch.png)
 
-*To start: **1** open the executable picker, **2** confirm the selected game path, **3** enable Collision Viewer if you want geometry, then **4** click **Launch game**.*
+*Click the folder button **(1)** and select the game executable. Verify the path **(2)**, enable Collision Viewer **(3)** if you want to see geometry, and click **Launch game** **(4)**.*
 
 1. Keep LAB Plus open.
 2. Click **Launch game** on the **Viewer** tab. LAB Plus starts Steam if needed, including for separate game installations.
