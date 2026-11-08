@@ -4,9 +4,7 @@ The **Research** tab opens individual windows for exploring movement, levels and
 
 Some research features require **Meathook**, which you can enable in **DESRU → Cheats** before launching the game through LAB Plus. These requirements concern the tools' data, not the ability to toggle their settings while playing.
 
-![Research tools with Finisher Visualizer highlighted](images/04-research-tools.png)
-
-*The **Finisher Visualizer** card **(1)** opens the Glory Kill and Chainsaw controls.*
+![Research tab in LAB Plus](images/04-research-tools.png)
 
 ## Movement lab
 
