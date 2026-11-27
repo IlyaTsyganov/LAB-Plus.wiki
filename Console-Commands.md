@@ -21,6 +21,7 @@ LAB Plus can be controlled from the **DOOM Eternal console**, as well as from it
 | Command | Value / arguments | What it does |
 | --- | --- | --- |
 | `labplus_viewer_show` | `0 or 1` | Enable/disable Collision Viewer |
+| `labplus_shots_show` | `0 or 1` | Show/hide geometry that blocks projectiles |
 | `labplus_collision_show` | `0 or 1` | Show/hide world collision |
 | `labplus_triggers_show` | `0 or 1` | Show/hide triggers |
 | `labplus_walls_show` | `0 or 1` | Show/hide invisible walls |
@@ -52,26 +53,27 @@ labplus_inspector_show 1
 | --- | --- | --- |
 | `labplus_commands_list` | `—` | Show available LAB Plus console commands and cvars |
 | `labplus_encounters_list` | `—` | Print the active encounter list |
-| `labplus_enemies` | `0 or 1` | Show/hide the enemy health HUD |
-| `labplus_enemy_hp_bars` | `0 or 1` | Show/hide enemy HP bars above enemies |
-| `labplus_timers` | `0 or 1` | Show/hide gameplay countdowns |
-| `labplus_techs` | `0 or 1` | Show/hide speedrun technique status |
+| `labplus_enemies_show` | `0 or 1` | Show/hide the enemy health HUD |
+| `labplus_enemy_hp_bars_show` | `0 or 1` | Show/hide enemy HP bars above enemies |
+| `labplus_timers_show` | `0 or 1` | Show/hide gameplay countdowns |
+| `labplus_techs_show` | `0 or 1` | Show/hide speedrun technique status |
 | `labplus_debughud_scale` | `0.5 to 3` | Set in-game research text size; no value queries current size |
+| `labplus_record` | `0 or 1` | Record research samples (1) or stop recording (0) |
 | `labplus_recording_start` | `—` | Start or resume recording a research timeline |
 | `labplus_recording_stop` | `—` | Stop research timeline recording |
 | `labplus_recording_clear` | `—` | Start a new research session |
 | `labplus_markers_add` | `text` | Add a named marker to the current recording |
-| `labplus_trigger_set` | `class 0/1` | Show/hide one exact trigger class |
-| `labplus_position` | `0 or 1` | Show or hide player coordinates in the Debug HUD |
-| `labplus_angles` | `0 or 1` | Show or hide player view angles in the Debug HUD |
+| `labplus_trigger_set` | `class [0 or 1]` | Query visibility of one exact trigger class, or show/hide it with 0/1 |
+| `labplus_position_show` | `0 or 1` | Show or hide player coordinates in the Debug HUD |
+| `labplus_angles_show` | `0 or 1` | Show or hide player view angles in the Debug HUD |
 | `labplus_load_last_save` | `—` | Reload the last successfully loaded LAB Plus archive for the current Steam account, game patch and campaign |
 
 **Examples:**
 
 ```text
-labplus_enemies 1
-labplus_enemy_hp_bars 1
-labplus_timers 1
+labplus_enemies_show 1
+labplus_enemy_hp_bars_show 1
+labplus_timers_show 1
 labplus_debughud_scale 1.5
 labplus_recording_start
 labplus_markers_add Bridge approach
@@ -89,14 +91,14 @@ These are the LAB controls also available in the standalone [LAB app](https://gi
 
 | Command | Value / arguments | What it does |
 | --- | --- | --- |
-| `labplus_speedometer_show` | `0/1 [current|landing|vertical]` | Main speedometer switch, or one selected meter |
-| `labplus_speedometer_showlanding` | `0/1` | Show/hide the Landing meter |
-| `labplus_speedometer_showvertical` | `0/1` | Show/hide the Vertical meter |
-| `labplus_speedometer_verticalsign` | `0/1` | Use a +/− direction sign for vertical speed |
-| `labplus_speedometer_x_pos` | `pixels [current|landing|vertical]` | Horizontal text position; omit meter to change all three |
-| `labplus_speedometer_y_pos` | `pixels [current|landing|vertical]` | Vertical text position; omit meter to change all three |
-| `labplus_speedometer_size` | `0.1–10 [current|landing|vertical]` | Speedometer text size; omit meter to change all three |
-| `labplus_speedometer_color` | `R G B [current|landing|vertical]` | RGB color channels 0–255; omit meter to change all three |
+| `labplus_speedometer_show` | `0/1 [current\|landing\|vertical]` | Main speedometer switch, or one selected meter |
+| `labplus_speedometer_landing_show` | `0/1` | Show/hide the Landing meter |
+| `labplus_speedometer_vertical_show` | `0/1` | Show/hide the Vertical meter |
+| `labplus_speedometer_sign_vertical` | `0/1` | Use a +/− direction sign for vertical speed |
+| `labplus_speedometer_x_pos` | `pixels [current\|landing\|vertical]` | Horizontal text position; omit meter to change all three |
+| `labplus_speedometer_y_pos` | `pixels [current\|landing\|vertical]` | Vertical text position; omit meter to change all three |
+| `labplus_speedometer_size` | `0.1–10 [current\|landing\|vertical]` | Speedometer text size; omit meter to change all three |
+| `labplus_speedometer_color` | `R G B [current\|landing\|vertical]` | RGB color channels 0–255; omit meter to change all three |
 | `labplus_lowhptintopacity` | `0–100` | Adjust low-health red screen opacity |
 
 **Examples:**
@@ -106,7 +108,7 @@ labplus_speedometer_show 1
 labplus_speedometer_size 1.5 current
 labplus_speedometer_x_pos 200 current
 labplus_speedometer_color 138 213 233 vertical
-labplus_speedometer_verticalsign 1
+labplus_speedometer_sign_vertical 1
 labplus_lowhptintopacity 35
 ```
 
@@ -125,6 +127,7 @@ Older command names are still accepted, so existing console binds can continue t
 | `labplus_viewer` | labplus_viewer_show |
 | `labplus_triggers` | labplus_triggers_show |
 | `labplus_collision` | labplus_collision_show |
+| `labplus_shots` | labplus_shots_show |
 | `labplus_walls` | labplus_walls_show |
 | `labplus_inspector` | labplus_inspector_show |
 | `labplus_disabled` | labplus_disabled_volumes_show |
@@ -133,12 +136,17 @@ Older command names are still accepted, so existing console binds can continue t
 | `labplus_distance` | labplus_viewer_distance |
 | `labplus_trigger` | labplus_trigger_set |
 | `labplus_path` | labplus_path_show |
-| `labplus_record` | research recording toggle (0/1) |
 | `labplus_player` | labplus_player_show |
 | `labplus_attempts` | labplus_attempts_show |
 | `labplus_surface` | labplus_surface_show |
 | `labplus_clear` | labplus_recording_clear |
 | `labplus_mark` | labplus_markers_add |
+| `labplus_enemies` | labplus_enemies_show |
+| `labplus_enemy_hp_bars` | labplus_enemy_hp_bars_show |
+| `labplus_position` | labplus_position_show |
+| `labplus_angles` | labplus_angles_show |
+| `labplus_timers` | labplus_timers_show |
+| `labplus_techs` | labplus_techs_show |
 
 ## Game cheat commands
 
