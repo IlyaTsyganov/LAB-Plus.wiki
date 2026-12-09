@@ -6,7 +6,7 @@ LAB Plus can be controlled from the **DOOM Eternal console**, as well as from it
 
 ![Built-in Help window showing LAB Plus console commands](images/07-help-commands.png)
 
-*Click **Help** **(1)** and open the **Commands** tab **(2)**. Click **Close** **(3)** to return to LAB Plus.*
+*Click **Help (1)** and open the **Commands tab (2)**. Use **Close (3)** to return to LAB Plus.*
 
 - Start DOOM Eternal through **LAB Plus**.
 - For the research-side `labplus_` commands and cvars, enable **Meathook in DESRU → Cheats** before launching the game.
@@ -14,7 +14,20 @@ LAB Plus can be controlled from the **DOOM Eternal console**, as well as from it
 - Changes to settings are reflected in LAB Plus and can be made while the game is running.
 - Type `labplus_commands_list` in the console for the available LAB Plus command list.
 
-**What's the difference between a command and a cvar?** For everyday use, not much: enter the name and a value in the game console. The tables separate them to make the full list easier to browse.
+## Queries and toggles
+
+A **cvar** stores a value; an **action command** performs an operation. Their no-argument behavior differs.
+
+Binary native cvars support the standard engine syntax:
+
+```text
+toggle labplus_viewer_show
+bind x "toggle labplus_viewer_show"
+```
+
+`toggle` comes **before** the cvar name; it is not a value after it. Binary value completion offers `0` and `1`. Numeric controls and parameterized actions are not automatically toggleable.
+
+Entering a cvar without arguments shows its current value, factory default and description. Saved preferences are current values, not replacement factory defaults. Actions missing required parameters show their own description and syntax; intentional zero-argument actions and read-only queries retain their documented behavior.
 
 ## Collision Viewer and research display
 
@@ -52,6 +65,8 @@ labplus_inspector_show 1
 | Command | Value / arguments | What it does |
 | --- | --- | --- |
 | `labplus_commands_list` | `—` | Show available LAB Plus console commands and cvars |
+| `labplus_ai_freeze` | `0 or 1; omit to query` | Request global AI freeze or restoration |
+| `labplus_ai_freeze_status` | `—` | Report requested and observed freeze state, current AI values and tracked originals |
 | `labplus_encounters_list` | `—` | Print the active encounter list |
 | `labplus_enemies_show` | `0 or 1` | Show/hide the enemy health HUD |
 | `labplus_enemy_hp_bars_show` | `0 or 1` | Show/hide enemy HP bars above enemies |
@@ -118,7 +133,7 @@ You can enter a LAB speedometer command **without any arguments** to see its cur
 
 ## Alternative command names
 
-Older command names are still accepted, so existing console binds can continue to work. For new binds, prefer the main command and cvar names above.
+The following alternative names refer to the same controls.
 
 | Alternative command | Same as |
 | --- | --- |

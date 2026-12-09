@@ -13,12 +13,18 @@ Keep the included files and subfolders together. Don't copy the EXE to a differe
 
 LAB Plus requires **Windows x64**, **.NET 10 Desktop Runtime (x64)** and **Microsoft Edge WebView2 Runtime**. If Windows reports a missing runtime, install it and start LAB Plus again.
 
-## 2. Select DOOM Eternal
+## 2. Select a game installation
 
-1. Open the **Viewer** tab.
-2. Next to **Game executable**, click the folder button.
-3. Select `DOOMEternalx64vk.exe` in your DOOM Eternal installation folder.
-4. Verify that the selected path is the version you want to launch.
+1. Open **Other → Game installations**.
+2. Click **Add executable** and select `DOOMEternalx64vk.exe` from the installation you want to use.
+3. Check the detected version and optionally edit **Display name**.
+4. In **Viewer → Game version**, select the installation to launch.
+
+![Adding and naming game installations in Other](images/24-other.png)
+
+*Choose a profile under **Installation (1)**, use **Add executable (2)** to add a game path, and edit **Display name (3)** to rename it. **Remove (4)** removes the profile without deleting game files. The optional **Windows 11 Alt-Tab / dossier workaround (5)** is under Input.*
+
+LAB Plus remembers your installations and selection. See [Other](Other#game-installations) for profile management and save-data considerations.
 
 ## 3. Set up the firewall rule in DESRU
 
@@ -36,19 +42,21 @@ For the smoothest setup, enable Meathook in DESRU **before** starting DOOM Etern
 
 ## 4. Launch the game
 
-The highlighted controls below are the four settings you use most often on your first launch.
+Select the required installation in **Viewer → Game version**, enable Collision Viewer if wanted, then click **Launch game**.
 
 ![Selecting the game executable and launching through LAB Plus](images/01-install-launch.png)
 
-*Click the folder button **(1)** and select the game executable. Verify the path **(2)**, enable Collision Viewer **(3)** if you want to see geometry, and click **Launch game** **(4)**.*
+*Select the installation in **Game version (1)**. Manage executable profiles under **Other (2)**. Enable **Collision Viewer (3)** if wanted, then click **Launch game (4)**.*
 
 1. Keep LAB Plus open.
 2. Click **Launch game** on the **Viewer** tab. LAB Plus starts Steam if needed, including for separate game installations.
-3. Once the game starts, use the **Viewer**, **Research**, **Saves** and **LAB** tabs as needed.
+3. Once the game starts, use the **Viewer**, **Research**, **Saves**, **LAB** and **Other** tabs as needed.
 
 **Important:** Start the game using LAB Plus, not directly from Steam. If DOOM Eternal was already running outside LAB Plus, close it and relaunch through the app.
 
 You can enable or disable features, change colors, adjust speedometers and show or hide HUD elements **while the game is running**. Turning an option off removes that feature's on-screen output.
+
+Selecting another installation does not replace an already-running game. Close it and launch the desired installation through LAB Plus.
 
 ## What next?
 

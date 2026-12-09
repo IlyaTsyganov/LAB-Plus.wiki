@@ -16,7 +16,7 @@ Some in-game checkpoint operations require **Meathook**, which is enabled throug
 
 ![Choosing a Steam save folder and archiving a checkpoint](images/19-saves-library.png)
 
-*Click the folder button **(1)** to select your Steam save folder. Enter an optional checkpoint name **(2)** and click **Save** **(3)**. The **Created** header **(4)** sorts by date, and the grip below the list **(5)** changes its height.*
+*Use the **folder button (1)** to choose the Steam save folder. Enter an optional **checkpoint name (2)** and click **Save (3)**. Use **Created (4)** to sort by date and the **grip below the list (5)** to change its height.*
 
 1. Play until the game has completed a checkpoint/autosave.
 2. Open **Saves** in LAB Plus.
@@ -32,7 +32,7 @@ You can also archive a completed checkpoint when the game is at the loading prom
 
 ![Selecting an existing checkpoint and loading it into the open slot](images/20-saves-load.png)
 
-*Select one checkpoint using its row or checkbox **(1)**. Use **Search checkpoints** or **Categories** **(2)** to find it. Click **Load** **(3)** above the list to load it into the current campaign slot.*
+*Select **one checkpoint (1)** using its row or checkbox. Use **Search checkpoints (2)** or **Categories (3)** to find it, then click **Load (4)** to load it into the current campaign slot.*
 
 1. Enter the campaign save slot that should receive the checkpoint.
 2. Open **Saves** and select **one** saved checkpoint.
@@ -47,7 +47,7 @@ To repeat a successful load from the game, use [`labplus_load_last_save`](Consol
 
 ![Category menu with custom categories and their trash buttons](images/21-saves-categories.png)
 
-*Click **Categories** **(1)** and select a category **(2)**. Its trash button **(3)** removes the category and moves its checkpoints to **Uncategorized**. Enter a name and click **+** **(4)** to create a category.*
+*Open **Categories (1)** and choose a **category (2)**. Its **trash button (3)** removes a custom category and moves its checkpoints to Uncategorized. Enter a name and click **+ (4)** to create a category.*
 
 | Control | What it does |
 | --- | --- |

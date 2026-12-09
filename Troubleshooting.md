@@ -4,7 +4,7 @@ Check these common issues before changing or reinstalling anything.
 
 ## DOOM Eternal won't launch
 
-- Confirm that **Game executable** points to `DOOMEternalx64vk.exe`.
+- Check **Viewer → Game version** and confirm that its path under **Other → Game installations** points to `DOOMEternalx64vk.exe`.
 - In DESRU, verify that the **outbound firewall blocking rule** is enabled for the selected game executable.
 - Close any already running instance of DOOM Eternal, then try **Launch game** again.
 
@@ -49,6 +49,14 @@ Make sure **LAB → Speedometers → Enabled** is on and at least one individual
 - Enter a campaign save slot in the game first.
 - Select exactly one checkpoint when loading.
 - If the operation still fails, check that the checkpoint belongs to the same Steam account and suitable game installation.
+
+## Entity file is empty or has no highlight
+
+Load a level, verify the selected installation and read the source-status message. The entity may be runtime-spawned, or its name/class may not match one unique declaration. Use **Open extracted .entities…** with the correct map and installation when automatic loading is unavailable.
+
+## Tab still fails after Alt-Tab
+
+The optional workaround is under **Other → Input**, defaults off and is inactive on Windows 10. Windows 11 in-game effectiveness is not yet verified. If it does not help, disable it and report the game version, Alt/AltGr key used and reproduction steps, with relevant `logs/labplus.log` diagnostics.
 
 ## Need more help?
 

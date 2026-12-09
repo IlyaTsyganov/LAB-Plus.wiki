@@ -6,5 +6,6 @@
 - [Research Tools](Research-Tools)
 - [Saves](Saves)
 - [LAB Features](LAB-Features)
+- [Other](Other)
 - [Console Commands](Console-Commands)
 - [Troubleshooting](Troubleshooting)

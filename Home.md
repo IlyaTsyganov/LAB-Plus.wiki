@@ -9,7 +9,7 @@
 If you're using LAB Plus for the first time, follow [Installation & First Launch](Installation-and-first-launch). The essential setup is simple:
 
 1. Extract the full release archive and run `LABPlus.exe`.
-2. Select your DOOM Eternal executable and prepare the firewall rule using DESRU.
+2. Add your executable in **Other → Game installations**, select it in **Viewer → Game version**, and prepare its firewall rule using DESRU.
 3. Launch the game with **Launch game** in LAB Plus.
 4. Turn the features you want on or off as you play.
 
@@ -25,6 +25,7 @@ Some advanced tools need **Meathook**, which is enabled through **DESRU → Chea
 | [Research](Research-Tools) | Record movement, compare attempts, preview finishers and inspect gameplay information. |
 | [Saves](Saves) | Archive and load checkpoints for repeatable practice. |
 | [LAB](LAB-Features) | Display speedometers, use Lighting Fix and adjust game options. |
+| [Other](Other) | Manage game installation profiles and configure the optional Windows 11 Alt-Tab workaround. |
 
 You can also control many features without leaving the game using [Console Commands](Console-Commands).
 

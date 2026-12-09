@@ -15,7 +15,7 @@ You can turn the viewer and each category on or off without restarting the game.
 
 ![Geometry controls with the Projectile Collision mode set to All clips](images/02-viewer-geometry.png)
 
-*Toggle **World collision** **(1)**. With **Projectile collision** enabled, choose a mode from its dropdown **(2)**. Toggle **Triggers** **(3)** or **Invisible walls** **(4)** as needed. Pick **Outlines** or **Filled** **(5)** and set the **View distance** **(6)**.*
+*Toggle **World collision (1)**. With Projectile collision enabled, choose its **mode (2)**. Toggle **Triggers (3)** and **Invisible walls (4)** as needed. Choose **Outlines** or **Filled (5)** and adjust **View distance (6)**.*
 
 | Setting | Purpose |
 | --- | --- |
@@ -73,7 +73,7 @@ Changes apply while the game runs and are saved automatically. **Show listed** a
 
 ![Volume inspector, disabled volumes and recent changes](images/03-volume-inspector.png)
 
-*Enable **Volume inspector** **(1)**, then set its **Color** and **Fill opacity** **(2)**. **Disabled volumes** **(3)** and **Recent changes** **(4)** are separate overlay controls.*
+*Enable **Volume inspector (1)**, then set its **Color** and **Fill opacity (2)**. **Disabled volumes (3)** and **Recent changes (4)** are separate controls under Geometry.*
 
 **Volume inspector** helps identify what you're looking at:
 

@@ -8,7 +8,7 @@ Everything on this tab can be adjusted while DOOM Eternal is running, as long as
 
 ![Speedometer visibility, position, size and text colors](images/05-lab-speedometers.png)
 
-*The **1** master switch enables the speedometer display. Configure the **2** Horizontal, **3** Landing and **4** Vertical meters separately, including visibility, position, size and text color.*
+*The **Enabled switch (1)** controls speedometer display. Configure **Horizontal (2)**, **Landing (3)** and **Vertical (4)** separately, including visibility, position, size and color. The Vertical row also contains **Show +/− sign**.*
 
 The speedometers display movement speed in-game, making them useful for jumps, landings and route practice.
 
@@ -44,7 +44,7 @@ For speedometer commands, see [Console Commands](Console-Commands#lab-speedomete
 
 ![Game options with the checkpoint and mission reset delay control](images/06-lab-options.png)
 
-*Game options include **1** Lighting Fix, **2** Q/E + Modbot fix, **3** Remove checkpoint and mission reset delay, **4** Hide AMD driver line and **5** Red screen opacity.*
+*Game options include **Lighting Fix (1)**, **Q/E + Modbot fix (2)**, **Remove checkpoint and mission reset delay (3)**, **Hide AMD driver line (4)** and **Red screen opacity (5)**.*
 
 ## Lighting Fix
 
